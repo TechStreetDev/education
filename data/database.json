@@ -3965,6 +3965,11 @@
     "country": null
   },
   {
+    "domain": "alu.inspt.utn.edu.ar",
+    "org": "Instituto Nacional Superior del Profesorado Técnico of the Universidad Tecnológica Nacional",
+    "country": "AR"
+  },
+  {
     "domain": "alu.isfalcone.edu.it",
     "org": "Istituto d'Istruzione Secondaria Superiore \"Giovanni Falcone\" Loano",
     "country": "IT"
@@ -78298,6 +78303,11 @@
     "domain": "np.ac.rs",
     "org": "Drzavni Univerzitet u Novom Pazaru",
     "country": "RS"
+  },
+  {
+    "domain": "np.edu",
+    "org": "National Park College",
+    "country": null
   },
   {
     "domain": "np.edu.sg",
