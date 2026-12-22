@@ -6050,6 +6050,11 @@
     "country": "VN"
   },
   {
+    "domain": "arenawebsecurity.edu.bd",
+    "org": "Arena Web Security",
+    "country": "BD"
+  },
+  {
     "domain": "arendalsskolen.no",
     "org": "Arendal skole",
     "country": "NO"
@@ -6485,6 +6490,11 @@
     "country": "GR"
   },
   {
+    "domain": "asfa.k12.tr",
+    "org": "ASFA EĞİTİM KURUMLARI",
+    "country": "TR"
+  },
+  {
     "domain": "asfc.ac.uk",
     "org": "Ashton Sixth Form College",
     "country": "GB"
@@ -6833,6 +6843,11 @@
     "domain": "asturias.edu.co",
     "org": "Asturias Corporación Universitaria",
     "country": "CO"
+  },
+  {
+    "domain": "astust.edu.et",
+    "org": "Adama Science and Technology University",
+    "country": "ET"
   },
   {
     "domain": "asu.ac.jp",
@@ -18098,6 +18113,11 @@
     "domain": "ck41.ru",
     "org": "Московский Индустриальный Колледж",
     "country": "RU"
+  },
+  {
+    "domain": "ckcet.ac.in",
+    "org": "C.K.COLLEGE OF ENGINEERING AND TECHNOLOGY",
+    "country": "IN"
   },
   {
     "domain": "ckik.hu",
@@ -44235,6 +44255,11 @@
     "country": null
   },
   {
+    "domain": "hilla-unc.edu.iq",
+    "org": "جامعة الحلة",
+    "country": "IQ"
+  },
+  {
     "domain": "hillbrook.qld.edu.au",
     "org": "Hillbrook Anglican School",
     "country": "AU"
@@ -46548,6 +46573,11 @@
     "domain": "hust.edu.ye",
     "org": "Hadhramout University of Science and Technology",
     "country": "YE"
+  },
+  {
+    "domain": "hustudents.edu.et",
+    "org": "Hawassa University",
+    "country": "ET"
   },
   {
     "domain": "hut.edu.cn",
@@ -95360,8 +95390,8 @@
     "country": "CZ"
   },
   {
-    "domain": "skolabaltaci.cz",
-    "org": "Střední škola Baltaci s. r. o.",
+    "domain": "skolaaxis.cz",
+    "org": "Střední škola AXIS Zlín s.r.o.",
     "country": "CZ"
   },
   {
