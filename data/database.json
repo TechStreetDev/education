@@ -27450,6 +27450,11 @@
     "country": "BR"
   },
   {
+    "domain": "edu.femxa.com",
+    "org": "XFP - Centros de Formación Profesional Femxa",
+    "country": null
+  },
+  {
     "domain": "edu.fh-wien.ac.at",
     "org": "FHWien der WKW",
     "country": "AT"
@@ -64910,6 +64915,11 @@
     "country": "MY"
   },
   {
+    "domain": "limkokwing.edu.sl",
+    "org": "Limkokwing University of Creative Technology Sierra Leone Campus",
+    "country": "SL"
+  },
+  {
     "domain": "limt.co.uk",
     "org": "London Institute of Management and Technology",
     "country": "GB"
@@ -89848,6 +89858,11 @@
     "domain": "sainte-elisabeth.com",
     "org": "Sainte Elisabeth",
     "country": null
+  },
+  {
+    "domain": "sainte-gertrude.be",
+    "org": "Institut Sainte-Gertrude Brugelette (Belgium)",
+    "country": "BE"
   },
   {
     "domain": "sainteanne.ca",
