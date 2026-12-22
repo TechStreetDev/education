@@ -16020,6 +16020,11 @@
     "country": "FR"
   },
   {
+    "domain": "centralelille.com",
+    "org": "Ecole Centrale de Lille",
+    "country": null
+  },
+  {
     "domain": "centralelille.fr",
     "org": "Centrale Lille",
     "country": "FR"
@@ -56890,6 +56895,11 @@
     "country": "CN"
   },
   {
+    "domain": "jitnashik.edu.in",
+    "org": "Jawahar Education Society's Institute of Technology, Management & Research, Nashik",
+    "country": "IN"
+  },
+  {
     "domain": "jiu.ac",
     "org": "Jakarta International University",
     "country": "SH"
@@ -81430,6 +81440,11 @@
     "country": "VN"
   },
   {
+    "domain": "ouerp.in",
+    "org": "Oriental University, Indore",
+    "country": "IN"
+  },
+  {
     "domain": "ouhk.edu.hk",
     "org": "Open University of Hong Kong",
     "country": "HK"
@@ -81438,6 +81453,11 @@
     "domain": "ouhsc.edu",
     "org": "University of Oklahoma Health Sciences Center",
     "country": null
+  },
+  {
+    "domain": "oui.edu.in",
+    "org": "Oriental University, Indore",
+    "country": "IN"
   },
   {
     "domain": "ouj.ac.jp",
@@ -124663,6 +124683,11 @@
     "domain": "upnjatim.ac.id",
     "org": "Universitas Pembangunan Nasional Veteran East Java",
     "country": "ID"
+  },
+  {
+    "domain": "upnpn.com",
+    "org": "Universidad Pedagógica Nacional Unidad 053 Piedras Negras",
+    "country": null
   },
   {
     "domain": "upnvj.ac.id",
