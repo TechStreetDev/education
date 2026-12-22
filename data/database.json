@@ -14705,6 +14705,11 @@
     "country": "DE"
   },
   {
+    "domain": "caseedupk.onmicrosoft.com",
+    "org": "Sir Syed CASE Institute of Technology",
+    "country": null
+  },
+  {
     "domain": "cashmere.school.nz",
     "org": "Cashmere High School",
     "country": "NZ"
@@ -33977,6 +33982,11 @@
   {
     "domain": "femaf.com.br",
     "org": "Faculdade de Educação Memorial Adelaide Franco - FEMAF",
+    "country": "BR"
+  },
+  {
+    "domain": "femass.edu.br",
+    "org": "Faculdade Municipal Professor Miguel Ângelo da Silva Santos",
     "country": "BR"
   },
   {
@@ -63725,6 +63735,11 @@
     "country": null
   },
   {
+    "domain": "lecturer.poltesa.ac.id",
+    "org": "Politeknik Negeri Sambas",
+    "country": "ID"
+  },
+  {
     "domain": "lecturer.unri.ac.id",
     "org": "Universitas Riau",
     "country": "ID"
@@ -84432,6 +84447,11 @@
   {
     "domain": "poltektegal.ac.id",
     "org": "Politeknik Harapan Bersama",
+    "country": "ID"
+  },
+  {
+    "domain": "poltesa.ac.id",
+    "org": "Politeknik Negeri Sambas",
     "country": "ID"
   },
   {
