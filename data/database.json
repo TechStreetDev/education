@@ -3235,6 +3235,11 @@
     "country": "IN"
   },
   {
+    "domain": "aktu.edu.in",
+    "org": "Dr. A. P. J. Abdul Kalam Technical University, Lucknow",
+    "country": "IN"
+  },
+  {
     "domain": "aktuacin.onmicrosoft.com",
     "org": "Sagar Institute of Technology and Management",
     "country": null
@@ -4933,6 +4938,11 @@
     "domain": "amit365.org.il",
     "org": "אמי\"ת בנים מודיעין",
     "country": "IL"
+  },
+  {
+    "domain": "amity.ac.mu",
+    "org": "Amity Institute of Higher Education",
+    "country": "MU"
   },
   {
     "domain": "amity.edu",
@@ -53845,6 +53855,11 @@
     "country": "NL"
   },
   {
+    "domain": "issatgf.u-gafsa.tn",
+    "org": "Institut Supérieur des Sciences Appliquées et de Technologie de Gafsa",
+    "country": "TN"
+  },
+  {
     "domain": "issatkas.u-kairouan.tn",
     "org": "Institut Supérieur des Sciences Appliquées et de Technologie de Kasserine",
     "country": "TN"
@@ -70875,6 +70890,11 @@
     "country": "JP"
   },
   {
+    "domain": "mie.ac.mu",
+    "org": "Mauritius Institute of Education",
+    "country": "MU"
+  },
+  {
     "domain": "miet.ac.in",
     "org": "Meerut Institute of Engineering & Technology",
     "country": "IN"
@@ -86382,6 +86402,11 @@
   {
     "domain": "qegsss.org.uk",
     "org": "Queen Elizabeth Grammar School",
+    "country": "GB"
+  },
+  {
+    "domain": "qehpupil.co.uk",
+    "org": "Queen Elizabeth's Hospital",
     "country": "GB"
   },
   {
@@ -117188,6 +117213,11 @@
     "domain": "umma.com.mx",
     "org": "Universidad Mundo Maya",
     "country": "MX"
+  },
+  {
+    "domain": "ummah.ac.id",
+    "org": "Universitas Muhammadiyah Mahakarya Aceh",
+    "country": "ID"
   },
   {
     "domain": "ummg.edu.mm",
