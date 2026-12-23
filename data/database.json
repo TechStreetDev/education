@@ -95405,6 +95405,11 @@
     "country": "HR"
   },
   {
+    "domain": "skola-kbely.cz",
+    "org": "Základní škola Praha - Kbely",
+    "country": "CZ"
+  },
+  {
     "domain": "skola.boras.se",
     "org": "Sven Eriksonsgymnasiet",
     "country": "SE"
@@ -134360,6 +134365,11 @@
     "country": "CN"
   },
   {
+    "domain": "zs-pracska.cz",
+    "org": "Základní škola, Praha 10, Práčská 37",
+    "country": "CZ"
+  },
+  {
     "domain": "zs.wolczyn.pl",
     "org": "Zespół Szkół w Wołczynie",
     "country": "PL"
@@ -135003,6 +135013,16 @@
     "domain": "zstz.edu.pl",
     "org": "Zespół Szkół Techniczno-Zawodowych w Piekarach Śląskich",
     "country": "PL"
+  },
+  {
+    "domain": "zsvc.cz",
+    "org": "Základní škola a Mateřská škola Věry Čáslavské",
+    "country": "CZ"
+  },
+  {
+    "domain": "zsverycaslavske.cz",
+    "org": "Základní škola a Mateřská škola Věry Čáslavské",
+    "country": "CZ"
   },
   {
     "domain": "zsvltava.onmicrosoft.com",
