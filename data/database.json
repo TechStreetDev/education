@@ -68415,6 +68415,11 @@
     "country": "IN"
   },
   {
+    "domain": "manzalaacademy.edu.eg",
+    "org": "معاهد المنزلة العليا",
+    "country": "EG"
+  },
+  {
     "domain": "maol.fr",
     "org": "Universite Catholique de lOuest Litoral",
     "country": "FR"
@@ -129622,6 +129627,11 @@
   {
     "domain": "voltafr.edu.it",
     "org": "I.I.S. (Istituto di Istruzione superiore) Alessandro Volta, Frosinone",
+    "country": "IT"
+  },
+  {
+    "domain": "voltatechub.edu.it",
+    "org": "Istituto Tecnico Tecnologico Statale Alessandro Volta",
     "country": "IT"
   },
   {
