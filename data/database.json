@@ -39720,6 +39720,11 @@
     "country": "IN"
   },
   {
+    "domain": "gnc.edu.np",
+    "org": "Greenfield National College",
+    "country": "NP"
+  },
+  {
     "domain": "gncasc.org",
     "org": "Guru Nanak College of Arts, Science and Commerce",
     "country": null
@@ -58135,6 +58140,11 @@
     "country": "NL"
   },
   {
+    "domain": "kalvium.community",
+    "org": "Kalvium (Affiliated with University Of Mysore)",
+    "country": null
+  },
+  {
     "domain": "kamakura-u.ac.jp",
     "org": "Kamakura Women's College",
     "country": "JP"
@@ -63992,6 +64002,11 @@
   {
     "domain": "leerling.vova.nl",
     "org": "Voortgezet Onderwijs van Amsterdam",
+    "country": "NL"
+  },
+  {
+    "domain": "leerling.vowalcheren.nl",
+    "org": "Stichting voor Voortgezet Onderwijs op Walcheren, Students",
     "country": "NL"
   },
   {
@@ -129723,6 +129738,11 @@
     "domain": "vossie.net",
     "org": "Eduvos",
     "country": null
+  },
+  {
+    "domain": "vowalcheren.nl",
+    "org": "Stichting voor Voortgezet Onderwijs op Walcheren, Teachers",
+    "country": "NL"
   },
   {
     "domain": "voxelschool.com",
