@@ -26175,6 +26175,11 @@
     "country": null
   },
   {
+    "domain": "dypakurdi.onmicrosoft.com",
+    "org": "Dr. D. Y. Patil College of Engineering, Akurdi, Pune",
+    "country": null
+  },
+  {
     "domain": "dypatil.edu",
     "org": "DY Patil University",
     "country": null
@@ -37950,6 +37955,11 @@
     "country": "TW"
   },
   {
+    "domain": "gcoea.ac.in",
+    "org": "Government College of Engineering, Amravati",
+    "country": "IN"
+  },
+  {
     "domain": "gcoeara.ac.in",
     "org": "Government College of Engineering and Research, Avasari Khurd",
     "country": "IN"
@@ -39418,6 +39428,11 @@
     "domain": "globalcity.sti.edu",
     "org": "STI College Global City",
     "country": null
+  },
+  {
+    "domain": "globalcity.sti.edu.ph",
+    "org": "STI College Global City",
+    "country": "PH"
   },
   {
     "domain": "globalopencampus.com",
