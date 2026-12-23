@@ -1,5 +1,10 @@
 [
   {
+    "domain": ".assgz365.de",
+    "org": "Albert-Schweizer-Schule",
+    "country": "DE"
+  },
+  {
     "domain": "0442752c.paysdelaloire.education",
     "org": "Lycée Aimé Césaire",
     "country": null
@@ -6743,6 +6748,11 @@
     "domain": "aspu.ru",
     "org": "Astrakhan State University",
     "country": "RU"
+  },
+  {
+    "domain": "ass-gross-zimmern.de",
+    "org": "Albert-Schweizer-Schule",
+    "country": "DE"
   },
   {
     "domain": "ass-vs.de",
@@ -20003,6 +20013,11 @@
     "domain": "concordia.edu.pk",
     "org": "Concordia Colleges",
     "country": "PK"
+  },
+  {
+    "domain": "concordian.org",
+    "org": "Concordian International School, Bangkok",
+    "country": null
   },
   {
     "domain": "concordiashanghai.org",
@@ -39847,6 +39862,11 @@
   {
     "domain": "goegy.de",
     "org": "Goethe-Gymnasium Regensburg",
+    "country": "DE"
+  },
+  {
+    "domain": "goethe365.de",
+    "org": "Goetheschule Dieburg",
     "country": "DE"
   },
   {
@@ -84993,6 +85013,11 @@
     "domain": "prcss.edu.sg",
     "org": "Pasir Ris Crest Secondary School",
     "country": "SG"
+  },
+  {
+    "domain": "preahsisowath.edu.kh",
+    "org": "New Generation School of Preah Sisowath High School",
+    "country": "KH"
   },
   {
     "domain": "preciousheritageschool.com",
