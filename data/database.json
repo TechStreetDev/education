@@ -18740,6 +18740,11 @@
     "country": "CN"
   },
   {
+    "domain": "cncosbuc.ro",
+    "org": "Colegiul Național Bilingv \"George Coșbuc\"",
+    "country": "RO"
+  },
+  {
     "domain": "cncv.ro",
     "org": "Colegiul National Cantemir Voda",
     "country": "RO"
@@ -20348,6 +20353,11 @@
     "domain": "cos.edu",
     "org": "College of the Sequoias",
     "country": null
+  },
+  {
+    "domain": "cosbucbilingv.ro",
+    "org": "Colegiul Național Bilingv \"George Coșbuc\"",
+    "country": "RO"
   },
   {
     "domain": "cosc.edu",
@@ -33783,6 +33793,11 @@
     "domain": "fcoe.org",
     "org": "Fresno County Schools",
     "country": null
+  },
+  {
+    "domain": "fcot.ac.uk",
+    "org": "Farnborough College of Technology",
+    "country": "GB"
   },
   {
     "domain": "fcpn.edu.bo",
@@ -60080,6 +60095,11 @@
     "country": "LT"
   },
   {
+    "domain": "kitss.edu.in",
+    "org": "Kamala Institute of Technology & Science",
+    "country": "IN"
+  },
+  {
     "domain": "kitsw.ac.in",
     "org": "Kakatiya Institute of Technology and Science, Warangal",
     "country": "IN"
@@ -60253,6 +60273,11 @@
     "domain": "kku.edu.sa",
     "org": "King Khaled University",
     "country": "SA"
+  },
+  {
+    "domain": "kkwagh.edu.in",
+    "org": "K. K. Wagh Institute of Engineering Education and Research, Nashik",
+    "country": "IN"
   },
   {
     "domain": "kkz.net.ua",
@@ -88175,6 +88200,11 @@
     "country": null
   },
   {
+    "domain": "rizvicollege.edu.in",
+    "org": "Rizvi College of Arts, Science and Commerce",
+    "country": "IN"
+  },
+  {
     "domain": "rjit.ac.in",
     "org": "Rustamji Institute Of Technology",
     "country": "IN"
@@ -93157,6 +93187,11 @@
   {
     "domain": "sesipb.org.br",
     "org": "Serviço Social da Indústria da Paraíba",
+    "country": "BR"
+  },
+  {
+    "domain": "sesisenai.org.br",
+    "org": "SENAI Santa Catarina – Serviço Nacional de Aprendizagem Industrial, Departamento Regional de Santa Catarina",
     "country": "BR"
   },
   {
