@@ -13115,6 +13115,11 @@
     "country": "GB"
   },
   {
+    "domain": "bucksiu.org",
+    "org": "Bucks County Intermediate Unit",
+    "country": null
+  },
+  {
     "domain": "bucs.fsw.edu",
     "org": "Florida Southwestern State College",
     "country": null
@@ -28063,6 +28068,11 @@
     "domain": "edu.sh",
     "org": null,
     "country": "SH"
+  },
+  {
+    "domain": "edu.sh.ch",
+    "org": "Kantonsschule Schaffhausen",
+    "country": "CH"
   },
   {
     "domain": "edu.sibstrin.ru",
@@ -58245,6 +58255,11 @@
     "country": "DE"
   },
   {
+    "domain": "kanti.sh.ch",
+    "org": "Kantonsschule Schaffhausen",
+    "country": "CH"
+  },
+  {
     "domain": "kantiana.ru",
     "org": "Immanuel Kant State University of Russia",
     "country": "RU"
@@ -61933,6 +61948,11 @@
     "domain": "kubsu.ru",
     "org": "Kuban State University",
     "country": "RU"
+  },
+  {
+    "domain": "kue.edu.et",
+    "org": "Kotebe University of Education",
+    "country": "ET"
   },
   {
     "domain": "kuef.kz",
@@ -125713,6 +125733,11 @@
     "domain": "usc.edu.ph",
     "org": "University of San Carlos",
     "country": "PH"
+  },
+  {
+    "domain": "usc.edu.py",
+    "org": "Universidad San Carlos",
+    "country": "PY"
   },
   {
     "domain": "usc.edu.tt",
