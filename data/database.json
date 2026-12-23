@@ -67140,6 +67140,11 @@
     "country": "FR"
   },
   {
+    "domain": "lyceesandarlasalle.cneap.fr",
+    "org": "Lycée Sandar - La Salle",
+    "country": "FR"
+  },
+  {
     "domain": "lyceesudmedoc.fr",
     "org": "Lycée Sud Médoc",
     "country": "FR"
@@ -77778,6 +77783,11 @@
     "domain": "nmims.edu",
     "org": "NMIMS",
     "country": null
+  },
+  {
+    "domain": "nmims.edu.in",
+    "org": "SVKM’s NMIMS (Narsee Monjee Institute of Management Studies)",
+    "country": "IN"
   },
   {
     "domain": "nmims.in",
