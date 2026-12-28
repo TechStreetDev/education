@@ -13205,6 +13205,11 @@
     "country": "UG"
   },
   {
+    "domain": "bugenhagen-ausbildung.de",
+    "org": "Bugenhagen Berufsbildungswerk",
+    "country": "DE"
+  },
+  {
     "domain": "buh.edu.vn",
     "org": "Trường Đại Học Ngân Hàng TPHCM",
     "country": "VN"
@@ -39540,6 +39545,11 @@
     "country": "JP"
   },
   {
+    "domain": "gm.ishikawa-nct.ac.jp",
+    "org": "National Institute of Technology, Ishikawa College",
+    "country": "JP"
+  },
+  {
     "domain": "gm.kl.edu.tw",
     "org": "基隆市立銘傳國中",
     "country": "TW"
@@ -53408,6 +53418,16 @@
     "domain": "ishcmc.edu.vn",
     "org": "International School Ho Chi Minh City",
     "country": "VN"
+  },
+  {
+    "domain": "ishikawa-nct.ac.jp",
+    "org": "National Institute of Technology, Ishikawa College",
+    "country": "JP"
+  },
+  {
+    "domain": "ishikawa.kosen-ac.jp",
+    "org": "National Institute of Technology, Ishikawa College",
+    "country": "JP"
   },
   {
     "domain": "isi-hagenberg.at",
