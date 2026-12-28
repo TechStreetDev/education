@@ -5305,6 +5305,11 @@
     "country": "BR"
   },
   {
+    "domain": "anigo.or.kr",
+    "org": "한국애니메이션고등학교",
+    "country": "KR"
+  },
+  {
     "domain": "anima.edu.uy",
     "org": "Ánima - Bachillerato Tecnológico",
     "country": "UY"
@@ -15448,6 +15453,11 @@
     "domain": "cdcsit.tu.edu.np",
     "org": "CDCSIT",
     "country": "NP"
+  },
+  {
+    "domain": "cdd.edu.ph",
+    "org": "Universidad de Dagupan",
+    "country": "PH"
   },
   {
     "domain": "cdfd.org.in",
@@ -56692,6 +56702,11 @@
   {
     "domain": "jeccac.in",
     "org": "JYOTHI ENGINEERING COLLEGE",
+    "country": "IN"
+  },
+  {
+    "domain": "jecjabalpur.ac.in",
+    "org": "jabalpur engineering college, jabalpur",
     "country": "IN"
   },
   {
