@@ -2730,6 +2730,11 @@
     "country": "CL"
   },
   {
+    "domain": "aiet.edu.in",
+    "org": "Apollo Institute of Engineering and Technology",
+    "country": "IN"
+  },
+  {
     "domain": "aiet.org.in",
     "org": "Alvas Insititue of engineering and technology",
     "country": "IN"
@@ -17203,6 +17208,16 @@
     "domain": "chmnu.edu.ua",
     "org": "Чорноморський національний університет імені Петра Могили",
     "country": "UA"
+  },
+  {
+    "domain": "chmsc.edu.ph",
+    "org": "Carlos Hilado Memorial State University",
+    "country": "PH"
+  },
+  {
+    "domain": "chmsu.edu.ph",
+    "org": "Carlos Hilado Memorial State University",
+    "country": "PH"
   },
   {
     "domain": "chnu.cv.ua",
