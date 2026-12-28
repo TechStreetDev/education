@@ -2770,6 +2770,11 @@
     "country": "JP"
   },
   {
+    "domain": "ail.edu.pk",
+    "org": "Al-Jinnah Institute for Law",
+    "country": "PK"
+  },
+  {
     "domain": "aiml.sce.edu.in",
     "org": "Saraswati College of Engineering",
     "country": "IN"
@@ -15490,6 +15495,11 @@
     "country": null
   },
   {
+    "domain": "cdsl-community.com",
+    "org": "COLEGIO DE SAN LEONARDO",
+    "country": null
+  },
+  {
     "domain": "cdsonla.edu.vn",
     "org": "Son La Community College",
     "country": "VN"
@@ -19958,6 +19968,11 @@
     "domain": "comp-sc.if.ua",
     "org": "Прикарпатський національний університет імені Василя Стефаника",
     "country": "UA"
+  },
+  {
+    "domain": "comp.sce.edu.in",
+    "org": "Department of Computer Science and Engineering, Saraswati College of engineering",
+    "country": "IN"
   },
   {
     "domain": "comp.uems.br",
@@ -60290,6 +60305,11 @@
     "country": "NZ"
   },
   {
+    "domain": "kiwu.ac.kr",
+    "org": "Kyung-in Women's University",
+    "country": "KR"
+  },
+  {
     "domain": "kjei.edu.in",
     "org": "Trinity College Of Engineering and Research",
     "country": "IN"
@@ -65683,6 +65703,11 @@
     "domain": "lka.lt",
     "org": "Military academy of Lithuania",
     "country": "LT"
+  },
+  {
+    "domain": "lkcengg.edu.in",
+    "org": "Lyallpur Khalsa College of Engineering",
+    "country": "IN"
   },
   {
     "domain": "lkka.lt",
@@ -74313,6 +74338,11 @@
     "domain": "mutah.edu.jo",
     "org": "Mu' tah University",
     "country": "JO"
+  },
+  {
+    "domain": "muthayammalengg.ac.in",
+    "org": "muthayammal engineering college",
+    "country": "IN"
   },
   {
     "domain": "muthesius.de",
@@ -103625,6 +103655,11 @@
     "country": "FR"
   },
   {
+    "domain": "student.suas.ac.in",
+    "org": "Symbiosis University Of Applied Sciences",
+    "country": "IN"
+  },
+  {
     "domain": "student.surry.edu",
     "org": "Surry Community College",
     "country": null
@@ -111722,6 +111757,11 @@
   {
     "domain": "txchiro.edu",
     "org": "Texas Chiropractic College",
+    "country": null
+  },
+  {
+    "domain": "txorierri.com",
+    "org": "Politeknika Txorierri",
     "country": null
   },
   {
