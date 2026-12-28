@@ -7950,6 +7950,11 @@
     "country": "GB"
   },
   {
+    "domain": "avponline.com.br",
+    "org": "Universidade Palista - UNIP",
+    "country": "BR"
+  },
+  {
     "domain": "avramiancucluj.ro",
     "org": "Liceul Teoretic \"Avram Iancu\"",
     "country": "RO"
@@ -39873,6 +39878,11 @@
     "domain": "go.meiho.edu.tw",
     "org": "美和科技大學",
     "country": "TW"
+  },
+  {
+    "domain": "go.mrapats.com",
+    "org": "Madison Ridgeland Academy",
+    "country": null
   },
   {
     "domain": "goa-orlova.cz",
@@ -76615,6 +76625,11 @@
     "country": "VN"
   },
   {
+    "domain": "neub.edu.bd",
+    "org": "neub.edu.bd",
+    "country": "BD"
+  },
+  {
     "domain": "neue-schule-magdeburg.de",
     "org": "Neue Schule Magdeburg",
     "country": "DE"
@@ -90758,6 +90773,11 @@
     "domain": "sanko.edu.tr",
     "org": "Sanko Üniversitesi",
     "country": "TR"
+  },
+  {
+    "domain": "sankogakuen.jp",
+    "org": "三幸学園大宮みらいAI＆IT専門学校",
+    "country": "JP"
   },
   {
     "domain": "sanktamaria.fhsk.se",
@@ -112898,6 +112918,11 @@
     "domain": "ubc.ca",
     "org": "Sauder School of Business",
     "country": "CA"
+  },
+  {
+    "domain": "ubd.ac.id",
+    "org": "Universitas Buddhi Dharma",
+    "country": "ID"
   },
   {
     "domain": "ubd.edu.bn",
