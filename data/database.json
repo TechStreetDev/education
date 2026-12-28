@@ -50290,6 +50290,11 @@
     "country": "IN"
   },
   {
+    "domain": "iitd.in",
+    "org": "Indian Institute of Technology Delhi",
+    "country": "IN"
+  },
+  {
     "domain": "iitdabudhabi.ac.ae",
     "org": "Indian Institute of Technology Delhi - Abu Dhabi",
     "country": "AE"
@@ -85553,6 +85558,11 @@
     "domain": "psa.edu.my",
     "org": "Sultan Salahuddin Abdul Aziz Shah Polytechnic",
     "country": "MY"
+  },
+  {
+    "domain": "psa.edu.np",
+    "org": "Pinnacle Scholars Academy",
+    "country": "NP"
   },
   {
     "domain": "psas.edu.my",
