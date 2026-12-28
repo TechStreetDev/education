@@ -52050,6 +52050,11 @@
     "country": null
   },
   {
+    "domain": "interdact.cz",
+    "org": "Střední odborná škola InterDACT s.r.o.",
+    "country": "CZ"
+  },
+  {
     "domain": "interfajardo.edu",
     "org": "Universidad Interamericana de Puerto Rico - Fajardo",
     "country": null
@@ -74120,6 +74125,11 @@
     "country": "RU"
   },
   {
+    "domain": "mujinterdact.cz",
+    "org": "Střední odborná škola InterDACT s.r.o.",
+    "country": "CZ"
+  },
+  {
     "domain": "mujonline.edu.in",
     "org": "Manipal University Jaipur",
     "country": "IN"
@@ -91435,11 +91445,6 @@
     "country": "SI"
   },
   {
-    "domain": "sc.coastandvale.academy",
-    "org": "Scalby School",
-    "country": null
-  },
-  {
     "domain": "sc.edu",
     "org": "University of South Carolina",
     "country": null
@@ -91473,6 +91478,11 @@
     "domain": "scad.edu",
     "org": "Savannah College of Art and Design",
     "country": null
+  },
+  {
+    "domain": "scalbyacademy.org.uk",
+    "org": "Scalby Academy",
+    "country": "GB"
   },
   {
     "domain": "scalda.nl",
