@@ -68300,6 +68300,11 @@
     "country": "IN"
   },
   {
+    "domain": "malolos.sti.edu.ph",
+    "org": "STI College Malolos",
+    "country": "PH"
+  },
+  {
     "domain": "malone.edu",
     "org": "Malone College",
     "country": null
@@ -76753,6 +76758,11 @@
     "domain": "newnextcollege.com",
     "org": "New Next International College",
     "country": null
+  },
+  {
+    "domain": "newpak.edu.pk",
+    "org": "New Pak Technical Training Centre",
+    "country": "PK"
   },
   {
     "domain": "newpaltz.edu",
@@ -86953,6 +86963,11 @@
     "domain": "raf.rs",
     "org": "Racunarski Fakultet, Belgrade",
     "country": "RS"
+  },
+  {
+    "domain": "rafflesgirlssch.edu.sg",
+    "org": "Raffles Girls' School (Secondary)",
+    "country": "SG"
   },
   {
     "domain": "rafisa.ch",
@@ -102670,6 +102685,11 @@
     "country": "DE"
   },
   {
+    "domain": "student.isste.cz",
+    "org": "Integrovaná střední škola technická a ekonomická Sokolov",
+    "country": "CZ"
+  },
+  {
     "domain": "student.istmtal.k12.tr",
     "org": "Istanbul Havalimanı MTAL",
     "country": "TR"
@@ -111568,6 +111588,11 @@
     "domain": "tversu.ru",
     "org": "Tver State University",
     "country": "RU"
+  },
+  {
+    "domain": "tvetmara.edu.my",
+    "org": "TVETMARA",
+    "country": "MY"
   },
   {
     "domain": "tvtc.gov.sa",
