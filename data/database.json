@@ -17966,7 +17966,7 @@
   },
   {
     "domain": "city.edu.my",
-    "org": "City University College of Science and Technology",
+    "org": "City University Malaysia",
     "country": "MY"
   },
   {
@@ -69833,6 +69833,11 @@
     "domain": "mechwart.com",
     "org": "Debreceni SZC Mechwart András Gépipari és Informatikai Technikum",
     "country": null
+  },
+  {
+    "domain": "med.nvu.edu.eg",
+    "org": "New Valley University",
+    "country": "EG"
   },
   {
     "domain": "med.teikyo-u.ac.jp",
