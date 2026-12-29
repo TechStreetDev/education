@@ -4245,6 +4245,11 @@
     "country": "BR"
   },
   {
+    "domain": "aluno.cnsdnf.com.br",
+    "org": "Colegio Nossa Senhora das Dores",
+    "country": "BR"
+  },
+  {
     "domain": "aluno.colegiomaanaim.net",
     "org": "Colégio Maanaim",
     "country": null
@@ -7428,6 +7433,11 @@
     "domain": "aucu.ru",
     "org": "Astrakhan State University of Architecture and Civil Engineering",
     "country": "RU"
+  },
+  {
+    "domain": "aud.ac.in",
+    "org": "Dr. B. R. Ambedkar University Delhi",
+    "country": "IN"
   },
   {
     "domain": "aud.edu",
@@ -47893,6 +47903,11 @@
     "domain": "icof.fr",
     "org": "Lycée technologique secondaire et supérieur privé sous contrat",
     "country": "FR"
+  },
+  {
+    "domain": "icom.edu.sl",
+    "org": "International College of Makeni (ICOM)",
+    "country": "SL"
   },
   {
     "domain": "iconcollege.ac.uk",
@@ -130355,6 +130370,11 @@
     "country": "NL"
   },
   {
+    "domain": "vu.sc.ug",
+    "org": "Victoria University Kampala",
+    "country": "UG"
+  },
+  {
     "domain": "vub.ac.be",
     "org": "Vrije Universiteit Brussel",
     "country": "BE"
@@ -134777,6 +134797,11 @@
   {
     "domain": "zse.opole.pl",
     "org": "Zespół Szkół Ekonomicznych w Opolu",
+    "country": "PL"
+  },
+  {
+    "domain": "zse.srem.pl",
+    "org": "Zespół Szkół Ekonomicznych w Śremie",
     "country": "PL"
   },
   {
