@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T21:07:51.794Z",
-  "count": 27105,
+  "generatedAt": "2027-01-02T05:09:31.267Z",
+  "count": 27106,
   "overridesApplied": 1,
   "source": {
     "repo": "https://github.com/JetBrains/swot",
-    "commit": "9a1cdc6e05f9712199f043b34529c5a6add090ab",
+    "commit": "c9ecdc672ad8e749596d27e9acee3ae842c49542",
     "license": "MIT"
   }
 }
